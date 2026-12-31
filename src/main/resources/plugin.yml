@@ -1,0 +1,11 @@
+name: ThunderTornado
+version: 1.0.0
+main: ru.thundertornado.ThunderTornadoPlugin
+api-version: '1.21'
+commands:
+  tornado:
+    description: Выдать Грозовую молнию
+    permission: thundertornado.give
+permissions:
+  thundertornado.give:
+    default: op
