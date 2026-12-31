@@ -150,6 +150,7 @@ public final class ThunderTornadoPlugin extends JavaPlugin implements Listener {
         target.addPotionEffect(new PotionEffect(PotionEffectType.BLINDNESS, EFFECT_TICKS, 0, false, false, true));
         target.addPotionEffect(new PotionEffect(PotionEffectType.SLOWNESS, EFFECT_TICKS, 9, false, false, true));
         target.addPotionEffect(new PotionEffect(PotionEffectType.SLOW_FALLING, EFFECT_TICKS, 0, false, false, true));
-        target.sendActionBar(ChatColor.YELLOW + "⚡ Ты поражён грозой! ⚡");
+        target.sendMessage(ChatColor.YELLOW + "⚡ Ты поражён грозой! ⚡");
+
     }
 }
